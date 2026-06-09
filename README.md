@@ -122,9 +122,10 @@ Then open **http://localhost:8080** in your browser.
 
 ## Author
 
-**Garvit Joshi**  
-B.Tech Computer Science — Graphic Era Hill University (2024–2028)  
-[GitHub](https://github.com/Garvitj48)
+**Garvit Joshi**
+B.Tech Computer Science — Graphic Era Hill University (2024–2028)
+[GitHub](https://github.com/Garvitj48) 
+
 ---
 
 ## License
